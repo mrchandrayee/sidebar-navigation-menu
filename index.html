@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#05080e">
+  <title>Sidebar Navigation Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <h1>Sidebar Navigation Menu</h1>
+
+    <section class="workspace" aria-label="Sidebar navigation demo and source code">
+      <div class="demo-window" id="demoWindow">
+        <div class="canvas" id="canvas">
+          <button class="menu-toggle" id="menuToggle" type="button"
+            aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="sidebar">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+
+          <nav class="sidebar" id="sidebar" aria-label="Main navigation" aria-hidden="true">
+            <ul class="nav-menu">
+              <li class="nav-item active"><a href="#dashboard" class="nav-link" data-page="Dashboard">Dashboard</a></li>
+              <li class="nav-item"><a href="#analytics" class="nav-link" data-page="Analytics">Analytics</a></li>
+              <li class="nav-item"><a href="#projects" class="nav-link" data-page="Projects">Projects</a></li>
+              <li class="nav-item"><a href="#messages" class="nav-link" data-page="Messages">Messages</a></li>
+              <li class="nav-item"><a href="#settings" class="nav-link" data-page="Settings">Settings</a></li>
+            </ul>
+          </nav>
+
+          <div class="overlay" id="overlay" aria-hidden="true"></div>
+
+          <article class="dashboard-content" id="dashboardContent">
+            <h2 id="pageTitle">Dashboard<br>Canvas</h2>
+            <p>
+              Click the hamburger icon in the top-left corner to witness the sidebar panel experience.
+              The navigation utilizes modern CSS transitions mapped to hardware-accelerated transforms,
+              producing fluid interaction layout mechanics.
+            </p>
+          </article>
+        </div>
+        <div class="comment-chip">Comment "sidebar" for code</div>
+      </div>
+
+      <section class="code-window" aria-label="HTML source shown in the video">
+        <pre><code><span class="code-tag">&lt;button</span> <span class="code-attr">class</span>=<span class="code-value">"menu-toggle"</span> <span class="code-attr">aria-label</span>=<span class="code-value">"Toggle Navigation Menu"</span><span class="code-tag">&gt;</span>
+  <span class="code-tag">&lt;span</span> <span class="code-attr">class</span>=<span class="code-value">"bar"</span><span class="code-tag">&gt;&lt;/span&gt;</span>
+  <span class="code-tag">&lt;span</span> <span class="code-attr">class</span>=<span class="code-value">"bar"</span><span class="code-tag">&gt;&lt;/span&gt;</span>
+  <span class="code-tag">&lt;span</span> <span class="code-attr">class</span>=<span class="code-value">"bar"</span><span class="code-tag">&gt;&lt;/span&gt;</span>
+<span class="code-tag">&lt;/button&gt;</span>
+
+<span class="code-tag">&lt;nav</span> <span class="code-attr">class</span>=<span class="code-value">"sidebar"</span><span class="code-tag">&gt;</span>
+  <span class="code-tag">&lt;ul</span> <span class="code-attr">class</span>=<span class="code-value">"nav-menu"</span><span class="code-tag">&gt;</span>
+    <span class="code-tag">&lt;li</span> <span class="code-attr">class</span>=<span class="code-value">"nav-item active"</span><span class="code-tag">&gt;&lt;a</span> <span class="code-attr">href</span>=<span class="code-value">"#"</span> <span class="code-attr">class</span>=<span class="code-value">"nav-link"</span><span class="code-tag">&gt;</span>Dashboard<span class="code-tag">&lt;/a&gt;&lt;/li&gt;</span>
+    <span class="code-tag">&lt;li</span> <span class="code-attr">class</span>=<span class="code-value">"nav-item"</span><span class="code-tag">&gt;&lt;a</span> <span class="code-attr">href</span>=<span class="code-value">"#"</span> <span class="code-attr">class</span>=<span class="code-value">"nav-link"</span><span class="code-tag">&gt;</span>Analytics<span class="code-tag">&lt;/a&gt;&lt;/li&gt;</span>
+    <span class="code-tag">&lt;li</span> <span class="code-attr">class</span>=<span class="code-value">"nav-item"</span><span class="code-tag">&gt;&lt;a</span> <span class="code-attr">href</span>=<span class="code-value">"#"</span> <span class="code-attr">class</span>=<span class="code-value">"nav-link"</span><span class="code-tag">&gt;</span>Projects<span class="code-tag">&lt;/a&gt;&lt;/li&gt;</span>
+    <span class="code-tag">&lt;li</span> <span class="code-attr">class</span>=<span class="code-value">"nav-item"</span><span class="code-tag">&gt;&lt;a</span> <span class="code-attr">href</span>=<span class="code-value">"#"</span> <span class="code-attr">class</span>=<span class="code-value">"nav-link"</span><span class="code-tag">&gt;</span>Messages<span class="code-tag">&lt;/a&gt;&lt;/li&gt;</span>
+    <span class="code-tag">&lt;li</span> <span class="code-attr">class</span>=<span class="code-value">"nav-item"</span><span class="code-tag">&gt;&lt;a</span> <span class="code-attr">href</span>=<span class="code-value">"#"</span> <span class="code-attr">class</span>=<span class="code-value">"nav-link"</span><span class="code-tag">&gt;</span>Settings<span class="code-tag">&lt;/a&gt;&lt;/li&gt;</span>
+  <span class="code-tag">&lt;/ul&gt;</span>
+<span class="code-tag">&lt;/nav&gt;</span>
+
+<span class="code-tag">&lt;div</span> <span class="code-attr">class</span>=<span class="code-value">"overlay"</span><span class="code-tag">&gt;&lt;/div&gt;</span></code></pre>
+      </section>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
